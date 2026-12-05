@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.1
+
+- Updated Electron to 44.10.0 and the undici and fast-uri dependencies for security fixes; the build tooling now uses tar 7.5.24.
+
 ## 1.3.0
 
 - FIGlet banners: 56 classic ASCII lettering fonts (ANSI Shadow, Slant, Bloody, DOS Rebel…) with a font gallery that previews your text. Copy text and TXT export give the banner exactly; PNG, GIF and video add colour gradients, glow and every screen effect.
