@@ -1,7 +1,7 @@
 /* Offline support: the app shell is cached on install; everything else
    (demo pictures, FIGlet fonts) is cached the first time it is used.
    Cached files are served at once and refreshed in the background. */
-const CACHE = 'tlk-ascii-1.3.0';
+const CACHE = 'tlk-ascii-1.3.1';
 const SHELL = [
   './', 'index.html', 'manifest.webmanifest', 'css/app.css',
   'js/version.js', 'js/i18n.js', 'js/charsets.js', 'js/palettes.js', 'js/presets.js', 'js/looks.js',
